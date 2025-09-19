@@ -1,0 +1,16 @@
+name: VeinSmeltPlugin
+main: com.veinsmelt.VeinSmeltPlugin
+version: 1.0.0
+api-version: 1.21
+description: Custom enchantment plugin with VeinMiner and AutoSmelt
+
+commands:
+  rune:
+    description: Rune plugin commands
+    usage: /rune give <player> <type>
+    permission: rune.give
+
+permissions:
+  rune.give:
+    description: Allows giving rune books to players
+    default: op

@@ -1,0 +1,7 @@
+# VeinSmelt Plugin Configuration
+spawn-chance: 0.05
+vein-mine:
+  enabled: true
+  limit: 30
+auto-smelt:
+  enabled: true
